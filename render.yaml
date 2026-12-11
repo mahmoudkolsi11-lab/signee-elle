@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: signee-elle
+    runtime: node
+    region: frankfurt
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATABASE_URL
+        sync: false
+      - key: APP_SECRET
+        sync: false
+      - key: WHATSAPP_NUMBER
+        value: "40774487734"
+      - key: CONTACT_EMAIL
+        value: mahmoudkolsi11@gmail.com
