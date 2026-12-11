@@ -314,7 +314,7 @@ export default function BagConfigurator() {
                 if (zoomed) zoomAt(50, 50);
               }}
             >
-              <img id="dosImg" src={srcOf(dos ? keyOf(sel, carry) : dk)} alt="" />
+              <img id="dosImg" src={back ? srcOf(dos ? keyOf(sel, carry) : dk) : '/img/dos-or.jpg'} alt="" />
               <span id="dosLbl">{dos ? 'Vue de face' : 'Vue de dos'}</span>
             </button>
           </div>
