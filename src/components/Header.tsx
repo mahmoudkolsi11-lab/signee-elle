@@ -33,7 +33,10 @@ export default function Header() {
           </button>
         </div>
         <a className="logo" href="#accueil" aria-label="Signée Elle, accueil">
-          <img src="/logo/logo-mark.svg" alt="" width={34} height={34} />
+          <picture>
+            <source srcSet="/logo/logo-mark-light.svg" media="(prefers-color-scheme: dark)" />
+            <img src="/logo/logo-mark.svg" alt="" width={34} height={34} />
+          </picture>
           <span>SIGNÉE ELLE</span>
         </a>
         <div className="tr">

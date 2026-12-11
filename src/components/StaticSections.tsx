@@ -220,7 +220,10 @@ export function Footer() {
     <footer className="foot">
       <div className="wrap">
         <a className="logo" href="#accueil" aria-label="Signée Elle, accueil">
-          <img src="/logo/logo-mark.svg" alt="" width={34} height={34} />
+          <picture>
+            <source srcSet="/logo/logo-mark-light.svg" media="(prefers-color-scheme: dark)" />
+            <img src="/logo/logo-mark.svg" alt="" width={34} height={34} />
+          </picture>
           <span>SIGNÉE ELLE</span>
         </a>
         <nav aria-label="Pied de page">
