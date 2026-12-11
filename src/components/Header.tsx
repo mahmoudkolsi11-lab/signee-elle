@@ -32,8 +32,9 @@ export default function Header() {
             </svg>
           </button>
         </div>
-        <a className="logo" href="#accueil">
-          SIGNÉE ELLE
+        <a className="logo" href="#accueil" aria-label="Signée Elle, accueil">
+          <img src="/logo/logo-mark.svg" alt="" width={34} height={34} />
+          <span>SIGNÉE ELLE</span>
         </a>
         <div className="tr">
           <button className="cartbtn" type="button" onClick={open}>

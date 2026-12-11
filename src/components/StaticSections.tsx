@@ -219,8 +219,9 @@ export function Footer() {
   return (
     <footer className="foot">
       <div className="wrap">
-        <a className="logo" href="#accueil">
-          SIGNÉE ELLE
+        <a className="logo" href="#accueil" aria-label="Signée Elle, accueil">
+          <img src="/logo/logo-mark.svg" alt="" width={34} height={34} />
+          <span>SIGNÉE ELLE</span>
         </a>
         <nav aria-label="Pied de page">
           <a href="#composer">Composer</a>
